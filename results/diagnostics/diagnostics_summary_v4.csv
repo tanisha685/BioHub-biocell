@@ -1,0 +1,2 @@
+dataset,nodes,edges,divisions,removed_isolated,detections_min,detections_max,detections_mean,link_mean_um,link_median_um,link_p95_um,track_len_mean,track_len_max,division_events,preset
+synthetic,163,149,5,0,12,15,13.583333333333334,0.7092508419876847,0.40625,1.7041483316481953,1.0347222222222223,2,5,v4
